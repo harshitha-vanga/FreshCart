@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshCart - Online Grocery Store</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">🥬 FreshCart</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="cart.html">My Cart</a>
+        <a href="orders.html">My Orders</a>
+        <a href="login.html" id="loginLink">Login</a>
+        <a href="register.html" id="registerLink">Register</a>
+        <button id="logoutBtn" class="nav-logout hidden">Logout</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <p class="eyebrow">FRESHNESS DELIVERED DAILY</p>
+        <h1>Fresh groceries.<br>Happy living.</h1>
+        <p>Shop fresh fruits, vegetables and daily essentials at great prices.</p>
+        <a href="#products" class="btn">Shop Now</a>
+    </div>
+    <div class="hero-art">🥦 🍎 🥛 🍅</div>
+</section>
+
+<main class="container" id="products">
+    <div class="section-heading">
+        <div>
+            <p class="eyebrow">OUR STORE</p>
+            <h2>Our Grocery Products</h2>
+        </div>
+        <p>Fresh essentials for your home</p>
+    </div>
+
+    <div id="productList" class="product-grid">
+        <p>Loading products...</p>
+    </div>
+</main>
+
+<footer>
+    <h3>🥬 FreshCart</h3>
+    <p>Your everyday grocery shopping partner.</p>
+    <p>© 2026 FreshCart. All rights reserved.</p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
