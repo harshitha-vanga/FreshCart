@@ -128,15 +128,44 @@ MongoDB is used to store:
 
 ## 📸 Application Screenshots
 
-Screenshots of the application will be added here.
+## 📸 Application Screenshots
 
-- Home Page
-- Login Page
-- Registration Page
-- Shopping Cart
-- Checkout Page
-- Order Success Page
-- My Orders Page
+The following screenshots showcase the main features and user interface of the FreshCart Grocery Shopping Website.
+
+### 1. Home Page
+Displays grocery products with images, names, and prices.
+
+![FreshCart Home Page](screenshots/home.png)
+
+### 2. User Login
+Allows registered users to securely log in to their accounts.
+
+![Login Page](screenshots/login.png)
+
+### 3. User Registration
+New users can create an account to access FreshCart.
+
+![Registration Page](screenshots/register.png)
+
+### 4. Shopping Cart
+Users can view selected grocery items, update quantities, and remove products.
+
+![Shopping Cart](screenshots/cart.png)
+
+### 5. Checkout Page
+Users can enter their delivery details and confirm their grocery orders.
+
+![Checkout Page](screenshots/checkout.png)
+
+### 6. Order Success
+Displays confirmation after successfully placing an order.
+
+![Order Success](screenshots/order-success.png)
+
+### 7. My Orders
+Users can view their previously placed grocery orders.
+
+![My Orders](screenshots/my-orders.png)
 
 ## 🎯 Project Objective
 
